@@ -1,0 +1,5 @@
+{
+  "name": "PDF Genius - AI Text Editor",
+  "description": "A powerful PDF editor allowing you to select, edit, and rewrite text within PDF documents using Gemini AI. Modify content directly in the browser with smart reflow capabilities.",
+  "requestFramePermissions": []
+}
