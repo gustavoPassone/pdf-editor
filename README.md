@@ -1,20 +1,62 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PDF Genius — AI Text Editor
 
-# Run and deploy your AI Studio app
+Editor de PDF no navegador que permite selecionar, editar e reescrever textos diretamente em documentos PDF com o auxílio da **Gemini AI**.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1aWtGSvD5yzXkkVXRaITbLxE8jcfBdFEx
+## Sobre o Projeto
 
-## Run Locally
+O **PDF Genius** carrega documentos PDF diretamente no navegador, identifica blocos de texto clicáveis em cada página e permite editar o conteúdo manualmente ou usando inteligência artificial (correção gramatical, tom profissional, resumo ou instruções personalizadas), exportando o resultado final em um novo arquivo PDF.
 
-**Prerequisites:**  Node.js
+---
 
+## Principais Recursos
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Visualização e edição no navegador:** Carregue qualquer PDF localmente sem precisar enviar o arquivo para servidores externos.
+- **Edição direta por blocos:** Clique em qualquer bloco de texto da página para editar seu conteúdo com barra de ferramentas flutuante.
+- **Assistente com Gemini AI:**
+  - Corrigir gramática e ortografia
+  - Tornar o texto mais profissional
+  - Resumir trechos longos
+  - Reescrever com instruções personalizadas
+- **Controles de visualização:** Ajuste de zoom (`Zoom In` / `Zoom Out`) e navegação por páginas.
+- **Exportação em PDF:** Gere e baixe o documento atualizado diretamente pelo navegador com `jsPDF`.
+
+---
+
+## Stack Utilizada
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Lucide Icons
+- **Manipulação de PDF:** `pdf.js` (renderização e extração de texto) e `jsPDF` (exportação)
+- **Inteligência Artificial:** Google Gemini API (`@google/genai`)
+
+---
+
+## Como Rodar Localmente
+
+### Pré-requisitos
+- **Node.js** (LTS)
+
+### Passo a passo
+
+1. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+2. Configure a variável de ambiente `GEMINI_API_KEY` no arquivo `.env.local` na raiz do projeto:
+   ```env
+   GEMINI_API_KEY=sua_chave_aqui
+   ```
+
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+### Build de Produção
+
+```bash
+npm run build
+npm run preview
+```
